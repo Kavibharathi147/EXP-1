@@ -76,4 +76,4 @@ kVL
 KCL
 <img width="1159" height="764" alt="Screenshot 2026-10-23 203720" src="https://github.com/user-attachments/assets/fec2da3b-e9e4-4857-bb11-fd68fdc9c850" />
 
-Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
+Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved. 
