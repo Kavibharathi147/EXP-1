@@ -43,37 +43,42 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
-<img width="377" height="377" alt="Screenshot 2026-10-25 151447" src="https://github.com/user-attachments/assets/f9f7e80f-3311-45fe-bbe2-66518cbf14e6" />
+<img width="1582" height="1198" alt="beee 1 1" src="https://github.com/user-attachments/assets/ef6b053c-2951-4bbc-9716-f52df2c06b0a" />
 
 
 
  
 
 b.  KCL:
- <img width="427" height="486" alt="Screenshot 2026-10-25 151501" src="https://github.com/user-attachments/assets/2c36d193-ef97-4340-838c-db5e5632bcf5" />
+<img width="1432" height="1240" alt="beee 1 2" src="https://github.com/user-attachments/assets/44a490dc-b333-4e1a-88b4-cbd5a3fcfe8b" />
+
 
 Tabulation:
 KVL
-<img width="227" height="426" alt="Screenshot 2026-10-25 151602" src="https://github.com/user-attachments/assets/5836bd8f-5110-41be-9525-0e6f2df09880" />
+<img width="1586" height="908" alt="beee 1 3" src="https://github.com/user-attachments/ass<img width="1823" height="1287" alt="beee 1 6" src="https://github.com/user-attachments/assets/f2623ad4-14a0-4857-ae55-8ca273351b70" />
+ets/c264c05e-cdec-46eb-967b-a19a3f275df8" />
+
+
 KCL
-<img width="467" height="213" alt="Screenshot 2026-10-25 151616" src="https://github.com/user-attachments/assets/e2755bc0-ddaa-434f-8100-edde3254ceba" />
+<img width="1604" height="828" alt="beee 1 4" src="https://github.com/user-attachments/assets/115d052c-74bb-4fd7-ba74-b0fffe6536e8" />
+
 
 
 calculation:
 
 a.   KVL:
-<img width="310" height="193" alt="Screenshot 2026-10-25 151517" src="https://github.com/user-attachments/assets/e3c24542-ba4d-471a-a5c5-6b2479348bdf" />
-
-<img width="410" height="347" alt="Screenshot 2026-10-25 151536" src="https://github.com/user-attachments/assets/eac2aae8-807b-40a1-bc19-76c47a02a1d1" />
+<img width="1801" height="1129" alt="beee 1 5" src="https://github.com/user-attachments/assets/da9024e5-fb04-4896-a1ae-584df77c0408" />
 
 b.  KCL:
-<img width="513" height="387" alt="Screenshot 2026-10-25 151544" src="https://github.com/user-attachments/assets/9b691c66-8c99-41c6-b797-96164674de65" />
-
+<img width="1823" height="1287" alt="beee 1 6" src="https://github.com/user-attachments/assets/5ea43fec-bc67-47c6-94fb-468442821c16" />
 
 RESULT:
-kVL
-<img width="935" height="682" alt="Screenshot 2026-10-23 203143" src="https://github.com/user-attachments/assets/62009bac-338b-4991-a319-8203d8b3ded3" />
-KCL
-<img width="1159" height="764" alt="Screenshot 2026-10-23 203720" src="https://github.com/user-attachments/assets/fec2da3b-e9e4-4857-bb11-fd68fdc9c850" />
+kVL:
+
+<img width="841" height="697" alt="image" src="https://github.com/user-attachments/assets/da229352-a527-4385-9237-294eef201703" />
+
+KCL:
+
+<img width="1151" height="635" alt="image" src="https://github.com/user-attachments/assets/c77e11ce-1b37-452c-a2f9-94958cd19ecf" />
 
 Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved. 
